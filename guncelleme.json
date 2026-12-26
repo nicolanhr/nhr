@@ -1,13 +1,13 @@
 {
   "app": "Stube",
-  "versionCode": 1000,
-  "versionName": "1.4.0",
+  "versionCode": 1002,
+  "versionName": "1.0.2",
   "minSupportedCode": 999,
   "forceUpdate": false,
   "title": "Yeni surum hazir",
-  "message": "LIVE / VOD / SERIES menuleri, aktivasyon ekrani ve EPG eklendi.",
-  "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.Tv-v4-GUNCEL.apk",
-  "apkSizeMb": 29.1,
-  "sha256": "28ecf5923097b59a261a6e1fc82b7de92edfd592990a3baea1df349da31dda1c",
-  "publishedAt": "2026-12-18"
+  "message": "M3U film/dizi ses ve goruntu duzeltmeleri, tek tikla acma, HEVC 10-bit alternatif kaynak, Cloudflare lisans sunucusu.",
+  "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
+  "apkSizeMb": 34.7,
+  "sha256": "ccd7912091b9cb03ffde8ea29420a8b7de0181244853ffa56701d754bbee0ccc",
+  "publishedAt": "2026-12-26"
 }
