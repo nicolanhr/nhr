@@ -1,13 +1,13 @@
 {
   "app": "Stube",
-  "versionCode": 1002,
-  "versionName": "1.0.2",
+  "versionCode": 1003,
+  "versionName": "1.0.3",
   "minSupportedCode": 999,
   "forceUpdate": false,
   "title": "Yeni surum hazir",
-  "message": "M3U film/dizi ses ve goruntu duzeltmeleri, tek tikla acma, HEVC 10-bit alternatif kaynak, Cloudflare lisans sunucusu.",
+  "message": "M3U film/dizi ses ve goruntu duzeltmeleri, tek tikla acma, HEVC 10-bit alternatif kaynak, Cloudflare lisans sunucusu, geri tusu STUBE.TO menusune donus.",
   "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
   "apkSizeMb": 34.7,
-  "sha256": "ccd7912091b9cb03ffde8ea29420a8b7de0181244853ffa56701d754bbee0ccc",
+  "sha256": "7cf39a651de4e3c92eae3c651b8ebfdd0fed3fd49edc85930b8ec5e8bffd6327",
   "publishedAt": "2026-12-26"
 }
