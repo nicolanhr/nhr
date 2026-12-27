@@ -1,13 +1,13 @@
 {
   "app": "Stube",
-  "versionCode": 1010,
-  "versionName": "1.0.10",
-  "minSupportedCode": 1010,
+  "versionCode": 1011,
+  "versionName": "1.0.11",
+  "minSupportedCode": 1011,
   "forceUpdate": true,
   "title": "Yeni surum hazir",
-  "message": "Guvenlik ve guncelleme paketi: APK imza dogrulamasi, sunucu tarafli Ed25519 imzali lisans, guclu keystore ve yedekleme korumasi (allowBackup=false). Stalker canli yayin listesine adult gruplar eklendi; adult film kartlarinda 18+ ikonu gosteriliyor. Adult sifre penceresi kucultuldu; dogru sifre uygulama kapanana kadar tekrar sorulmuyor. Son acik grup/sayfa hatirlaniyor. Vavoo ifadeleri kaldirildi, Mac Merkezi tek tikla calisiyor, video yukleme halkasi intro ile ayni ve sadece kanal adi gosteriliyor.",
+  "message": "Uc yonlu kaynak tamamlama: Stube.to, Stalker ve M3U film/dizileri birbirlerinin eksik yayin, ses/dublaj ve altyazi seceneklerini tamamlar. Oynaticida ayri SES ve ALTYAZI panelleri yalnizca yayinda gercek bulunan izleri listeler; cihaz dili hangi dildeyse (TR/DE/EN dahil tum diller) ses ve altyazi otomatik secilir, kullanici tercihi korunur. Stalker dizi/filmlerinde Stube.to ve M3U kaynaklari; M3U film/dizilerinde Stalker ve Stube.to kaynaklari listelenir. Altyazi etiketleri, varsayilan beyaz/asagi gorunum, yukleme halkasi ve kullanim kilavuzu (TR/DE/EN) guncellendi.",
   "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
-  "apkSizeMb": 36.7,
-  "sha256": "128ef873f972789501339b524d3dd82e21473ff2bd3b7684a2132a1eb97bc76a",
-  "publishedAt": "2026-12-26"
+  "apkSizeMb": 36.9,
+  "sha256": "949883b3eabeac784153ff05ea45040dfe8d68eb1f79251d1bdd4b8024924f07",
+  "publishedAt": "2026-12-27"
 }
