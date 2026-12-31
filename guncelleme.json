@@ -1,13 +1,13 @@
 {
   "app": "Stube",
-  "versionCode": 1013,
-  "versionName": "1.0.13",
-  "minSupportedCode": 1013,
+  "versionCode": 1,
+  "versionName": "0.0.0.1",
+  "minSupportedCode": 1,
   "forceUpdate": true,
   "title": "Yeni surum hazir",
-  "message": "Stube.Stream 1.0.13: M3U.VIP ve MY PLAYLIST listeleri tek geciste hizli indirilir ve CANLI / FILM / DIZILER kalici disk onbellegine yazilir; acilista onceki onbellek aninda yuklenir, sekmeler ve gruplar arasi gecis hizlanir. Ayarlar'a 'Grup Kategorilerini GIZLE/AC' eklendi: CANLI, FILM ve DIZILER gruplari/kategorileri gizlenip tekrar acilabilir; secim uygulama yeniden baslasa da kalicidir, gizli gruplar listelerden/oklardan/aramadan/ana sayfa seritlerinden kalkar ve acik olan grup gizlenirse ekran otomatik gorunur bir gruba doner. Dizi gruplarinda sag/sol ok odak kaliciligi ve kategori onbellegi, ANR duzeltmesi; ana sayfa saat/VPN ve serit duzenlemeleri, otomatik oynatma/yedek kaynak, dil algilama, 6. satir/2 satir izgara gezinmesi ve bos video logosu iyilestirmeleri; TR/DE/EN kullanim kilavuzu guncellendi.",
+  "message": "Stube.Stream 0.0.0.1: Lisans sistemi yenilendi. Test kodlari artik cihazdan bagimsizdir; en az 100 cihaza kadar kullanilabilir ve sure her cihazin kendi aktivasyonunda baslar. 1 Yillik kod tek cihaza baglidir. 3 Yillik ve Sinirsiz kodlar 1, 2 veya 3 cihaz destekler (varsayilan 3). Uygulama surumu 0.0.0.1 (versionCode 1) olarak guncellendi.",
   "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
   "apkSizeMb": 16.7,
-  "sha256": "dec9e965d18080a9f2c3f6167d74bf302ac35200062d83ad051b80a51a949321",
+  "sha256": "42577da732993c8a650f4a2f611d5ad57324fc59f24e073d94af7a2575d5fa01",
   "publishedAt": "2026-12-31"
 }
