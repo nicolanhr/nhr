@@ -5,7 +5,7 @@
   "minSupportedCode": 1,
   "forceUpdate": true,
   "title": "Yeni surum hazir",
-  "message": "Stube.Stream 0.0.0.1: Lisans sistemi yenilendi. Test kodlari artik cihazdan bagimsizdir; en az 100 cihaza kadar kullanilabilir ve sure her cihazin kendi aktivasyonunda baslar. 1 Yillik kod tek cihaza baglidir. 3 Yillik ve Sinirsiz kodlar 1, 2 veya 3 cihaz destekler (varsayilan 3). Uygulama surumu 0.0.0.1 (versionCode 1) olarak guncellendi.",
+  "message": "Stube.Stream 0.0.0.1: Lisans sistemi yenilendi.Uygulama surumu 0.0.0.1 (versionCode 1) olarak guncellendi.",
   "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
   "apkSizeMb": 16.7,
   "sha256": "42577da732993c8a650f4a2f611d5ad57324fc59f24e073d94af7a2575d5fa01",
