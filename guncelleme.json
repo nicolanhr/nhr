@@ -1,13 +1,13 @@
 {
   "app": "Stube",
-  "versionCode": 1011,
-  "versionName": "1.0.11",
-  "minSupportedCode": 1011,
+  "versionCode": 1013,
+  "versionName": "1.0.13",
+  "minSupportedCode": 1013,
   "forceUpdate": true,
   "title": "Yeni surum hazir",
-  "message": "Uc yonlu kaynak tamamlama: Stube.to, Stalker ve M3U film/dizileri birbirlerinin eksik yayin, ses/dublaj ve altyazi seceneklerini tamamlar. Oynaticida ayri SES ve ALTYAZI panelleri yalnizca yayinda gercek bulunan izleri listeler; cihaz dili hangi dildeyse (TR/DE/EN dahil tum diller) ses ve altyazi otomatik secilir, kullanici tercihi korunur. Stalker dizi/filmlerinde Stube.to ve M3U kaynaklari; M3U film/dizilerinde Stalker ve Stube.to kaynaklari listelenir. Altyazi etiketleri, varsayilan beyaz/asagi gorunum, yukleme halkasi ve kullanim kilavuzu (TR/DE/EN) guncellendi.",
+  "message": "Stube.Stream 1.0.13: M3U.VIP ve MY PLAYLIST listeleri tek geciste hizli indirilir ve CANLI / FILM / DIZILER kalici disk onbellegine yazilir; acilista onceki onbellek aninda yuklenir, sekmeler ve gruplar arasi gecis hizlanir. Ayarlar'a 'Grup Kategorilerini GIZLE/AC' eklendi: CANLI, FILM ve DIZILER gruplari/kategorileri gizlenip tekrar acilabilir; secim uygulama yeniden baslasa da kalicidir, gizli gruplar listelerden/oklardan/aramadan/ana sayfa seritlerinden kalkar ve acik olan grup gizlenirse ekran otomatik gorunur bir gruba doner. Dizi gruplarinda sag/sol ok odak kaliciligi ve kategori onbellegi, ANR duzeltmesi; ana sayfa saat/VPN ve serit duzenlemeleri, otomatik oynatma/yedek kaynak, dil algilama, 6. satir/2 satir izgara gezinmesi ve bos video logosu iyilestirmeleri; TR/DE/EN kullanim kilavuzu guncellendi.",
   "apkUrl": "https://github.com/nicolanhr/nhr/releases/download/v1.0.0/Stube.Stream.apk",
-  "apkSizeMb": 36.9,
-  "sha256": "949883b3eabeac784153ff05ea45040dfe8d68eb1f79251d1bdd4b8024924f07",
-  "publishedAt": "2026-12-27"
+  "apkSizeMb": 16.7,
+  "sha256": "dec9e965d18080a9f2c3f6167d74bf302ac35200062d83ad051b80a51a949321",
+  "publishedAt": "2026-12-31"
 }
